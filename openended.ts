@@ -1228,9 +1228,11 @@ async function startServer(): Promise<void> {
         }
         console.log("All 5 required tables found successfully:", found.join(", "));
 
-        app.listen(3000, () => {
-            console.log("MediStock running at http://localhost:3000");
-        });
+        const PORT = Number(process.env.PORT) || 3000;
+
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`MediStock running on port ${PORT}`);
+});
     } catch (error) {
         console.error(
             "Could not connect to MySQL. Check that MySQL is running and database settings are correct.",
