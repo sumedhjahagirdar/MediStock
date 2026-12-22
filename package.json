@@ -4,7 +4,8 @@
   "description": "",
   "main": "openended.ts",
   "scripts": {
-    "dev": "tsx openended.ts"
+    "dev": "tsx openended.ts",
+    "start": "npx tsx openended.ts"
   },
   "keywords": [],
   "author": "",
